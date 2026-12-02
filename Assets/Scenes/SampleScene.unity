@@ -961,6 +961,7 @@ GameObject:
   - component: {fileID: 537308456}
   - component: {fileID: 537308455}
   - component: {fileID: 537308458}
+  - component: {fileID: 537308459}
   m_Layer: 0
   m_Name: herochar_spritesheet(new)_32
   m_TagString: Untagged
@@ -1116,6 +1117,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.70022416, y: 0.94734526}
   m_EdgeRadius: 0
+--- !u!114 &537308459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 537308454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76e6ce3e0154048ae98882dcaf667f82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MyScript
 --- !u!1 &613106942
 GameObject:
   m_ObjectHideFlags: 0
